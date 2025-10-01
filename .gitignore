@@ -1,0 +1,27 @@
+# Entorno Virtual
+/venv/
+/env/
+/.venv/
+/ENV/
+env/
+venv/
+ENV/
+VENV/
+*.pyc
+
+# Archivos de Django
+*.log
+db.sqlite3
+/media/
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
